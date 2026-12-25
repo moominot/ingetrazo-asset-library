@@ -1,6 +1,6 @@
-# Extensions d'IngeTrazo: Library, components dinàmics i .skp
+# Render Studio Library (Biblioteca) per a IngeTrazo
 
-Tres extensions que s'instal·len per separat: `asset_manager/` (**Render Studio Library**), `dc_tools/` (components dinàmics) i `skp_dc_import/` (importar i exportar .skp). Render Studio és a `moominot/ingetrazo-render-studio`.
+Una extensió d'IngeTrazo: `asset_manager/` (**Render Studio Library**; en català, «Biblioteca de Render Studio»). Render Studio és a `moominot/ingetrazo-render-studio`. Fins a la 0.10.0 la Biblioteca era a `moominot/ingetrazo-skp-dc-import`, que ara només guarda les extensions retirades `dc_tools` i `skp_dc_import`.
 
 ## Com treballar amb l'usuari
 
@@ -24,5 +24,5 @@ bash tools/run_offline_tests.sh <carpeta amb el codi d'IngeTrazo>
 
 ## Notes
 
-- [docs/estat/NOTES-TECNIQUES.md](docs/estat/NOTES-TECNIQUES.md): el que se sap dels .skp, els components dinàmics, les caigudes i els models grans. Llegeix-ho abans de tocar `dc_tools` o `skp_dc_import`.
-- Moltes proves de `tests_su/` comparen amb bolcats del programa original que **no** són al repositori.
+- `skp_dc_import` surt al codi com a clau de dades (`group.ext["skp_dc_import"]`): és el format dels components dinàmics i no s'ha de canviar de nom.
+- [docs/estat/NOTES-TECNIQUES.md](docs/estat/NOTES-TECNIQUES.md): caigudes, models grans i la idea del *stand-in* al nucli.

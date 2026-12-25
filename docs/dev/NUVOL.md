@@ -55,7 +55,7 @@ Digueu sempre si una captura és de dins o de fora del programa.
    ```
 
    Proveu també el que surt del `.zip`.
-4. Commit del `.zip`, etiqueta (`vX.Y.Z` a Render Studio; `<paquet>-vX.Y.Z` a l'altre), `main` i `gh release create`.
+4. Commit del `.zip`, etiqueta (`vX.Y.Z`), `main` i `gh release create`.
 5. Catàleg: un PR per extensió des de `main` de `ingelibre/ingetrazo-extensions`, a la branca d'un *fork*, canviant `version`, `download` i `sha256` de `extensions/<id>.toml`. Comproveu-ho amb `python tools/catalog.py check <id>`.
 6. El camp `ingetrazo` de la fitxa és la versió **mínima** per instal·lar (ara 0.6.2.1): no l'apugeu sense motiu.
 7. **Textos del catàleg i de la interfície sense marques comercials** d'altres programes o fabricants (ho va demanar un mantenidor). El format `.skp` i els identificadors sí que es poden anomenar.
