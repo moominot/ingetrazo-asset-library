@@ -242,6 +242,7 @@ ok(len(fs) == 1 and fs[0]["name"].startswith("Home - ") and any(c.startswith("19
 ok(all(isinstance(people.entries({"people": [], "flat": f}), list) for f in (None, 3, {})), "…and an odd list of them is no harm")
 net.asked.clear(); got.clear(); src.download("models", fs[0], "1k", lambda p, err: got.append((p, err)))
 ok(got[0][1] == "" and got[0][0].suffix == ".igz" and net.asked == [people.BASE + "flat/pop-man.igz"] and src.cached("models", fs[0]) == got[0][0], f"…fetched as an .igz ({got})")
+ok(src._file({"id": "x", "name": "ผู้หญิง/นั่ง"}).name == "ผู้หญิงนั่ง.glb", "…a file's name keeps the marks over its letters")
 words = ["Flat", "Baroque etching", "Hand-coloured print", "Belle Époque", "Art Deco", "Modern movement", "Mid-century", "Pop collage", "Marker drawing", "CAD silhouette", "Post-digital collage", people.Source.notice, people.Source.label, people.Source.credit, "Walks in a video (Render Studio).", "Women", "Men", "Children", "Groups", "Animals", "Standing", "Sitting", "Walking", "Crouching", "Lying"]
 missing = [(f.stem, w) for f in (pathlib.Path(EXT) / "asset_manager" / "locales").glob("*.json") for w in words if w not in json.loads(f.read_text(encoding="utf-8"))]
 ok(not missing, f"its texts are in every language ({missing[:3]})")

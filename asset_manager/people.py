@@ -7,6 +7,7 @@ from __future__ import annotations
 import json
 import re
 import time
+import unicodedata
 from pathlib import Path
 
 from . import online, sources
@@ -165,7 +166,8 @@ class Source(sources.Source):
 
     def _file(self, e) -> Path:
         # a folder each (saving a model takes its whole folder), and the file with the person's name: the catalog shows it
-        name = "".join(c for c in e["name"] if c.isalnum() or c in " ,-_").strip() or e["id"]
+        # (combining marks are letters' accents and vowels in Thai, Lao or Arabic: they stay)
+        name = "".join(c for c in e["name"] if c.isalnum() or c in " ,-_" or unicodedata.category(c) in ("Mn", "Mc")).strip() or e["id"]
         return cache_root() / "models" / e["id"] / f"{name}{'.igz' if e.get('flat') else '.glb'}"
 
     def cached(self, kind, e, res=None):
