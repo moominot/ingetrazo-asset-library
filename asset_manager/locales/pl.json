@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "To, co zostanie w nim zapisane lub pobrane, od razu pojawia się w katalogu (przydatne dla folderu Pobrane przeglądarki). W przeciwnym razie katalog odczyta go ponownie po naciśnięciu Aktualizuj.",
 "What is in the shown folder…": "Zawartość pokazanego folderu…",
 "What is in the folder, and whether it is watched": "Co zawiera folder i czy jest obserwowany",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "Profile świetlne z domeny publicznej ze strony <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>."
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "Profile świetlne z domeny publicznej ze strony <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.",
+"Flat": "Płaskie",
+"Baroque etching": "Barokowa akwaforta",
+"Hand-coloured print": "Rycina ręcznie kolorowana",
+"Belle Époque": "Belle Époque",
+"Art Deco": "Art déco",
+"Modern movement": "Modernizm",
+"Mid-century": "Połowa wieku",
+"Pop collage": "Kolaż pop",
+"Marker drawing": "Rysunek markerem",
+"CAD silhouette": "Sylwetka CAD",
+"Post-digital collage": "Kolaż postcyfrowy",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "Płaskie postacie z lat 1620–1914 wycięto z rycin Rijksmuseum (domena publiczna)."
 }

@@ -235,7 +235,14 @@ ok(got[0][1] == "" and len(net.asked) == asked + 2 and any(u.endswith("walk/c-wa
 info = people.walk_info(ws["c-walks"])
 ok(info and info["glb"].endswith("c-walks.glb") and info["cycle"]["speed"] == 1.0, f"…which Render Studio is told of ({info})")
 ok(people.walk_info(es[0]) is None, "…and a standing one has none")
-words = [people.Source.label, people.Source.credit, "Walks in a video (Render Studio).", "Women", "Men", "Children", "Groups", "Animals", "Standing", "Sitting", "Walking", "Crouching", "Lying"]
+flat = {"id": "pop-man", "name": "Man", "names": {"ca": "Home"}, "style": "Pop collage", "years": "1965", "categories": ["Men"], "size": len(glb), "md5": md5}
+both = {"people": [person("a-one")], "flat": [flat, dict(flat, id="../evil"), dict(flat, id="no-sum", md5=""), "x"]}
+fs = [e for e in people.entries(both, "ca") if e.get("flat")]
+ok(len(fs) == 1 and fs[0]["name"].startswith("Home - ") and any(c.startswith("1965 ") for c in fs[0]["categories"]) and sources.matches(fs[0], "man pop"), f"flat people: with their style, found in English ({fs})")
+ok(all(isinstance(people.entries({"people": [], "flat": f}), list) for f in (None, 3, {})), "…and an odd list of them is no harm")
+net.asked.clear(); got.clear(); src.download("models", fs[0], "1k", lambda p, err: got.append((p, err)))
+ok(got[0][1] == "" and got[0][0].suffix == ".igz" and net.asked == [people.BASE + "flat/pop-man.igz"] and src.cached("models", fs[0]) == got[0][0], f"…fetched as an .igz ({got})")
+words = ["Flat", "Baroque etching", "Hand-coloured print", "Belle Époque", "Art Deco", "Modern movement", "Mid-century", "Pop collage", "Marker drawing", "CAD silhouette", "Post-digital collage", people.Source.notice, people.Source.label, people.Source.credit, "Walks in a video (Render Studio).", "Women", "Men", "Children", "Groups", "Animals", "Standing", "Sitting", "Walking", "Crouching", "Lying"]
 missing = [(f.stem, w) for f in (pathlib.Path(EXT) / "asset_manager" / "locales").glob("*.json") for w in words if w not in json.loads(f.read_text(encoding="utf-8"))]
 ok(not missing, f"its texts are in every language ({missing[:3]})")
 

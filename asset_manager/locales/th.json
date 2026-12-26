@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "สิ่งที่บันทึกหรือดาวน์โหลดลงในนั้นจะแสดงในแค็ตตาล็อกทันที (สะดวกสำหรับโฟลเดอร์ดาวน์โหลดของเบราว์เซอร์) มิฉะนั้นแค็ตตาล็อกจะอ่านใหม่เมื่อคุณกดอัปเดต",
 "What is in the shown folder…": "ในโฟลเดอร์ที่แสดงมีอะไร…",
 "What is in the folder, and whether it is watched": "มีอะไรในโฟลเดอร์ และมีการเฝ้าดูหรือไม่",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "โปรไฟล์แสงสาธารณสมบัติจาก <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>"
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "โปรไฟล์แสงสาธารณสมบัติจาก <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>",
+"Flat": "แบบแบน",
+"Baroque etching": "ภาพพิมพ์กัดกรดบาโรก",
+"Hand-coloured print": "ภาพพิมพ์ระบายสีมือ",
+"Belle Époque": "เบลล์เอป็อก",
+"Art Deco": "อาร์ตเดโค",
+"Modern movement": "โมเดิร์นมูฟเมนต์",
+"Mid-century": "กลางศตวรรษ",
+"Pop collage": "คอลลาจป๊อป",
+"Marker drawing": "ภาพวาดมาร์กเกอร์",
+"CAD silhouette": "เงาทึบ CAD",
+"Post-digital collage": "คอลลาจหลังดิจิทัล",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "รูปคนแบบแบนช่วงปี 1620 ถึง 1914 ตัดจากภาพพิมพ์ของพิพิธภัณฑ์ไรกส์ (สาธารณสมบัติ)"
 }

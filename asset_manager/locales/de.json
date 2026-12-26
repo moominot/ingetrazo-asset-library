@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "Was darin gespeichert oder heruntergeladen wird, erscheint sofort im Katalog (praktisch für den Download-Ordner des Browsers). Sonst liest der Katalog ihn neu ein, wenn Sie auf Aktualisieren drücken.",
 "What is in the shown folder…": "Inhalt des gezeigten Ordners…",
 "What is in the folder, and whether it is watched": "Was der Ordner enthält und ob er überwacht wird",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "Gemeinfreie Lichtprofile von <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>."
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "Gemeinfreie Lichtprofile von <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.",
+"Flat": "Flach",
+"Baroque etching": "Barocke Radierung",
+"Hand-coloured print": "Kolorierter Stich",
+"Belle Époque": "Belle Époque",
+"Art Deco": "Art déco",
+"Modern movement": "Klassische Moderne",
+"Mid-century": "Jahrhundertmitte",
+"Pop collage": "Pop-Collage",
+"Marker drawing": "Markerzeichnung",
+"CAD silhouette": "CAD-Silhouette",
+"Post-digital collage": "Postdigitale Collage",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "Die flachen Figuren von 1620 bis 1914 sind aus Drucken des Rijksmuseums ausgeschnitten (gemeinfrei)."
 }

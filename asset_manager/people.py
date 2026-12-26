@@ -46,7 +46,33 @@ def entries(listing: dict, lang: str = "en") -> list[dict]:
         if walk:
             e["walk"] = walk
         out.append(e)
+    out += _flat(listing.get("flat"), lang)
     return sorted(out, key=lambda e: e["name"].lower())
+
+
+def _flat(rows, lang: str) -> list[dict]:
+    """The flat people of ``index.json`` (``flat/<id>.igz``: a picture that always faces the camera), a list apart that
+    older versions do not read. Their style is in the name and, with its years, a category."""
+    out = []
+    for p in rows if isinstance(rows, list) else ():
+        if not isinstance(p, dict):
+            continue
+        aid, size, md5 = str(p.get("id") or ""), p.get("size"), str(p.get("md5") or "")
+        if not (_ID.match(aid) and _MD5.match(md5) and isinstance(size, int) and 0 < size <= MAX_FILE):
+            continue
+        names = p.get("names") if isinstance(p.get("names"), dict) else {}
+        english, style = str(p.get("name") or aid), str(p.get("style") or "")
+        name = str(names.get(lang) or english)
+        out.append({"id": aid, "name": f"{name} - {tr(style)}" if style else name, "size": size, "md5": md5, "flat": True,
+                    "categories": [tr("Flat"), *([f"{p.get('years') or ''} {tr(style)}".strip()] if style else []),
+                                   *(tr(str(c)) for c in p.get("categories") or ())],
+                    "tags": [english, style, *(str(t) for t in p.get("tags") or ())]})
+    return out
+
+
+def _remote(e) -> str:
+    """Where entry ``e`` is in the repository."""
+    return f"flat/{e['id']}.igz" if e.get("flat") else f"people/{e['id']}.glb"
 
 
 def _walk(w) -> dict | None:
@@ -87,13 +113,14 @@ class Source(sources.Source):
     key, label, kinds, resolutions = KEY, "People", ("models",), ()
     credit = (f'People from <a href="{REPO}">ingetrazo-persones</a>, made from the Microsoft Rocketbox avatars '
               '(© 2020 Microsoft, MIT licence).')
+    notice = "The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain)."
 
     def __init__(self, parent=None):
         super().__init__(parent)
         self.client = online.Client(HOSTS, parent)
 
     def site(self, e) -> str:
-        return f"{REPO}/blob/main/people/{e['id']}.glb"
+        return f"{REPO}/blob/main/{_remote(e)}"
 
     def listing(self, kind, done, refresh=False):
         path = cache_root() / "index.json"
@@ -139,7 +166,7 @@ class Source(sources.Source):
     def _file(self, e) -> Path:
         # a folder each (saving a model takes its whole folder), and the file with the person's name: the catalog shows it
         name = "".join(c for c in e["name"] if c.isalnum() or c in " ,-_").strip() or e["id"]
-        return cache_root() / "models" / e["id"] / f"{name}.glb"
+        return cache_root() / "models" / e["id"] / f"{name}{'.igz' if e.get('flat') else '.glb'}"
 
     def cached(self, kind, e, res=None):
         path = self._file(e)
@@ -151,7 +178,7 @@ class Source(sources.Source):
 
     def download(self, kind, e, res, done, progress=None, confirm=None):
         path = self._file(e)
-        files = [(path, f"{BASE}people/{e['id']}.glb", e["md5"], e["size"])]
+        files = [(path, BASE + _remote(e), e["md5"], e["size"])]
         w = e.get("walk")
         if w:
             files.append((walk_file(e), f"{BASE}walk/{e['id']}.glb", w["md5"], w["size"]))
