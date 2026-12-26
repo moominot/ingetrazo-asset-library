@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "ما يُحفظ أو يُنزَّل فيه يظهر في الكتالوج فورًا (مفيد لمجلد التنزيلات في المتصفح). وإلا فإن الكتالوج يقرؤه من جديد عند الضغط على تحديث.",
 "What is in the shown folder…": "محتوى المجلد المعروض…",
 "What is in the folder, and whether it is watched": "ما يوجد في المجلد، وهل هو مراقَب",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "ملفات إضاءة من الملكية العامة من <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>."
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "ملفات إضاءة من الملكية العامة من <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.",
+"Flat": "مسطحة",
+"Baroque etching": "حفر باروكي",
+"Hand-coloured print": "طبعة ملونة يدويًا",
+"Belle Époque": "الحقبة الجميلة",
+"Art Deco": "آرت ديكو",
+"Modern movement": "الحركة الحديثة",
+"Mid-century": "منتصف القرن",
+"Pop collage": "كولاج بوب",
+"Marker drawing": "رسم بأقلام التلوين",
+"CAD silhouette": "ظل CAD",
+"Post-digital collage": "كولاج ما بعد الرقمي",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "الأشخاص المسطحون من 1620 إلى 1914 مقصوصون من مطبوعات متحف ريكز (ملكية عامة)."
 }

@@ -989,6 +989,8 @@ class AssetPanel(QWidget):
         g = self._build_from(path, proxy=proxy)
         if g is not None and isinstance(e, dict) and e.get("walk"):
             self._mark_walking(g, e)
+        if g is not None and isinstance(e, dict) and e.get("flat"):
+            g.name = e["name"]                   # (its file carries the English one)
         self._place(g, ORIGIN)
 
     @staticmethod

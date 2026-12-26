@@ -110,7 +110,8 @@ window: reading the file, building the parts, preparing the drawing.
 
 - **Online** — free CC0 assets from **Poly Haven** (polyhaven.com: HDRIs, materials, 3-D
   models) and **ambientCG** (ambientcg.com: HDRIs, materials, decals and atlases). **People** (Models page) are light, posed figures of about 1 MB made from the Microsoft Rocketbox
-  avatars (MIT), fetched one at a time from github.com/moominot/ingetrazo-persones. Choose the site in a page's
+  avatars (MIT), fetched one at a time from github.com/moominot/ingetrazo-persones, and sixty **flat** ones that always face the
+  camera, in ten drawing styles from 1620 to 2015. Choose the site in a page's
   source box. **HDRIs** become Render Studio's 360° background; **materials** come with all their maps (colour, normal, roughness, AO,
   displacement, metal…) and load the paint bucket with the colour image at the material's real
   size (ambientCG's **Decals** and **Atlases** are on the **Materials** page too, as categories of their own; they come with an opacity map), with a `<colour image>.pbr.json` manifest next to it naming the other maps for a
@@ -185,4 +186,5 @@ GPL-3.0-or-later.
 
 - Proxies use the data format of PESI3D's [Proxies](https://github.com/PESI3D/ingetrazo-proxies) extension
   (GPL-3.0-or-later); no code is taken from it.
-- Poly Haven's and ambientCG's assets are CC0. The people are made from the Microsoft Rocketbox avatars (MIT).
+- Poly Haven's and ambientCG's assets are CC0. The people are made from the Microsoft Rocketbox avatars (MIT);
+  the flat ones from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).

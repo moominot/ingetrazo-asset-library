@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "保存或下载到其中的内容会立即显示在目录中（适合浏览器的“下载”文件夹）。否则，按“更新”时目录会重新读取它。",
 "What is in the shown folder…": "所示文件夹的内容…",
 "What is in the folder, and whether it is watched": "文件夹中有什么，以及是否监视",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "来自 <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a> 的公有领域光照配置文件。"
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "来自 <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a> 的公有领域光照配置文件。",
+"Flat": "平面",
+"Baroque etching": "巴洛克蚀刻",
+"Hand-coloured print": "手工上色版画",
+"Belle Époque": "美好年代",
+"Art Deco": "装饰艺术",
+"Modern movement": "现代主义运动",
+"Mid-century": "世纪中叶",
+"Pop collage": "波普拼贴",
+"Marker drawing": "马克笔画",
+"CAD silhouette": "CAD剪影",
+"Post-digital collage": "后数字拼贴",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "1620年至1914年的平面人物剪自荷兰国立博物馆的版画(公有领域)。"
 }

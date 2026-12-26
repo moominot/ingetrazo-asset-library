@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "Всё, что сохраняется или загружается в неё, сразу появляется в каталоге (удобно для папки «Загрузки» браузера). Иначе каталог перечитывает её при нажатии «Обновить».",
 "What is in the shown folder…": "Что в показанной папке…",
 "What is in the folder, and whether it is watched": "Что находится в папке и отслеживается ли она",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "Световые профили из общественного достояния с <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>."
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "Световые профили из общественного достояния с <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.",
+"Flat": "Плоские",
+"Baroque etching": "Барочный офорт",
+"Hand-coloured print": "Раскрашенная гравюра",
+"Belle Époque": "Прекрасная эпоха",
+"Art Deco": "Ар-деко",
+"Modern movement": "Модернизм",
+"Mid-century": "Середина века",
+"Pop collage": "Поп-коллаж",
+"Marker drawing": "Рисунок маркером",
+"CAD silhouette": "Силуэт САПР",
+"Post-digital collage": "Постцифровой коллаж",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "Плоские фигуры 1620–1914 годов вырезаны из гравюр Рейксмузеума (общественное достояние)."
 }

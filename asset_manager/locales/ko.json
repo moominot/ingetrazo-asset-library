@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "여기에 저장하거나 다운로드한 것이 카탈로그에 바로 나타납니다(브라우저의 다운로드 폴더에 편리합니다). 그렇지 않으면 업데이트를 누를 때 카탈로그가 다시 읽습니다.",
 "What is in the shown folder…": "표시된 폴더의 내용…",
 "What is in the folder, and whether it is watched": "폴더에 들어 있는 것과 감시 여부",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "<a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>의 퍼블릭 도메인 조명 프로필."
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "<a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>의 퍼블릭 도메인 조명 프로필.",
+"Flat": "평면",
+"Baroque etching": "바로크 에칭",
+"Hand-coloured print": "채색 판화",
+"Belle Époque": "벨 에포크",
+"Art Deco": "아르데코",
+"Modern movement": "근대 운동",
+"Mid-century": "미드센추리",
+"Pop collage": "팝 콜라주",
+"Marker drawing": "마커 드로잉",
+"CAD silhouette": "CAD 실루엣",
+"Post-digital collage": "포스트디지털 콜라주",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "1620년부터 1914년까지의 평면 인물은 레이크스 미술관 판화(퍼블릭 도메인)에서 오려낸 것입니다."
 }

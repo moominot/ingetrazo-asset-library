@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "ສິ່ງທີ່ບັນທຶກ ຫຼື ດາວໂຫຼດໃສ່ໃນນັ້ນຈະສະແດງໃນແຄັດຕາລັອກທັນທີ (ສະດວກສຳລັບໂຟນເດີດາວໂຫຼດຂອງບຣາວເຊີ). ຖ້າບໍ່ດັ່ງນັ້ນ ແຄັດຕາລັອກຈະອ່ານຄືນເມື່ອທ່ານກົດອັບເດດ.",
 "What is in the shown folder…": "ໃນໂຟນເດີທີ່ສະແດງມີຫຍັງ…",
 "What is in the folder, and whether it is watched": "ມີຫຍັງໃນໂຟນເດີ ແລະ ມີການເຝົ້າເບິ່ງຫຼືບໍ່",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "ໂປຣໄຟລ໌ແສງສາທາລະນະສົມບັດຈາກ <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>."
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "ໂປຣໄຟລ໌ແສງສາທາລະນະສົມບັດຈາກ <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.",
+"Flat": "ແບບແບນ",
+"Baroque etching": "ພາບພິມກັດກົດບາໂຣກ",
+"Hand-coloured print": "ພາບພິມລະບາຍສີດ້ວຍມື",
+"Belle Époque": "ເບລ ເອປອກ",
+"Art Deco": "ອາດເດໂກ",
+"Modern movement": "ຂະບວນການສະໄໝໃໝ່",
+"Mid-century": "ກາງສະຕະວັດ",
+"Pop collage": "ຄອລາດປັອບ",
+"Marker drawing": "ພາບແຕ້ມມາກເກີ",
+"CAD silhouette": "ເງົາ CAD",
+"Post-digital collage": "ຄອລາດຫຼັງດິຈິຕອນ",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "ຮູບຄົນແບບແບນແຕ່ປີ 1620 ຫາ 1914 ຕັດມາຈາກພາບພິມຂອງ Rijksmuseum (ສາທາລະນະສົມບັດ)."
 }

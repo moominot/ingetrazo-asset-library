@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "ここに保存またはダウンロードしたものがすぐにカタログに表示されます（ブラウザーのダウンロードフォルダーに便利です）。監視しない場合は、「更新」を押すとカタログが読み直します。",
 "What is in the shown folder…": "表示中のフォルダーの内容…",
 "What is in the folder, and whether it is watched": "フォルダーの内容と、監視するかどうか",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "<a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a> のパブリックドメインの配光プロファイル。"
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "<a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a> のパブリックドメインの配光プロファイル。",
+"Flat": "平面",
+"Baroque etching": "バロックのエッチング",
+"Hand-coloured print": "手彩色版画",
+"Belle Époque": "ベル・エポック",
+"Art Deco": "アール・デコ",
+"Modern movement": "近代運動",
+"Mid-century": "ミッドセンチュリー",
+"Pop collage": "ポップ・コラージュ",
+"Marker drawing": "マーカー画",
+"CAD silhouette": "CADシルエット",
+"Post-digital collage": "ポストデジタル・コラージュ",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "1620年から1914年の平面の人物は、アムステルダム国立美術館の版画(パブリックドメイン)から切り抜いたものです。"
 }

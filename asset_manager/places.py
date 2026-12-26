@@ -343,7 +343,7 @@ class Online(Place):
 
     def can(self, what, payload):
         src = self.source
-        return {"insert": True, "save": src.can_save, "export": src.can_export, "proxy": src.can_proxy}.get(what, False)
+        return {"insert": True, "save": src.can_save, "export": src.can_export, "proxy": src.can_proxy and not (isinstance(payload, dict) and payload.get("flat"))}.get(what, False)
 
     def insert(self, payload, proxy=False):
         panel, kind = self.panel, self.kind

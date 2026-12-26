@@ -277,5 +277,17 @@
 "What is saved or downloaded into it shows in the catalog at once (handy for the browser's Downloads folder). Otherwise the catalog reads it again when you press Update.": "Ce qui y est enregistré ou téléchargé apparaît aussitôt dans le catalogue (pratique pour le dossier Téléchargements du navigateur). Sinon, le catalogue le relit quand vous appuyez sur Actualiser.",
 "What is in the shown folder…": "Contenu du dossier affiché…",
 "What is in the folder, and whether it is watched": "Ce que contient le dossier, et s'il est surveillé",
-"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "Profils d'éclairage du domaine public de <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>."
+"Public-domain light profiles from <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.": "Profils d'éclairage du domaine public de <a href=\"https://renderman.pixar.com/ies-profiles\">renderman.pixar.com</a>.",
+"Flat": "Plates",
+"Baroque etching": "Eau-forte baroque",
+"Hand-coloured print": "Gravure coloriée",
+"Belle Époque": "Belle Époque",
+"Art Deco": "Art déco",
+"Modern movement": "Mouvement moderne",
+"Mid-century": "Milieu du siècle",
+"Pop collage": "Collage pop",
+"Marker drawing": "Dessin au feutre",
+"CAD silhouette": "Silhouette CAO",
+"Post-digital collage": "Collage postnumérique",
+"The flat figures from 1620 to 1914 are cut out of prints of the Rijksmuseum (public domain).": "Les figures plates de 1620 à 1914 sont découpées dans des estampes du Rijksmuseum (domaine public)."
 }
